@@ -295,10 +295,10 @@
   },
   {
     "GRID_CODE": "GJ-KU-ANJ-013",
-    "n_lists": 2,
+    "n_lists": 1,
     "n_birders": 4,
-    "n_species": 37,
-    "focal_lists": 2
+    "n_species": 20,
+    "focal_lists": 1
   },
   {
     "GRID_CODE": "GJ-KU-ANJ-017",
@@ -764,10 +764,10 @@
   },
   {
     "GRID_CODE": "GJ-KU-BHU-088",
-    "n_lists": 2,
-    "n_birders": 9,
-    "n_species": 32,
-    "focal_lists": 2
+    "n_lists": 3,
+    "n_birders": 14,
+    "n_species": 48,
+    "focal_lists": 3
   },
   {
     "GRID_CODE": "GJ-KU-BHU-089",
@@ -813,10 +813,10 @@
   },
   {
     "GRID_CODE": "GJ-KU-BHU-101",
-    "n_lists": 2,
-    "n_birders": 10,
-    "n_species": 32,
-    "focal_lists": 2
+    "n_lists": 1,
+    "n_birders": 4,
+    "n_species": 10,
+    "focal_lists": 1
   },
   {
     "GRID_CODE": "GJ-KU-BHU-102",
@@ -1006,6 +1006,13 @@
     "n_birders": 6,
     "n_species": 33,
     "focal_lists": 3
+  },
+  {
+    "GRID_CODE": "GJ-KU-GAN-001",
+    "n_lists": 1,
+    "n_birders": 4,
+    "n_species": 22,
+    "focal_lists": 1
   },
   {
     "GRID_CODE": "GJ-KU-GAN-004",
@@ -1344,13 +1351,6 @@
     "focal_lists": 0
   },
   {
-    "GRID_CODE": "GJ-KU-MAN-019",
-    "n_lists": 1,
-    "n_birders": 5,
-    "n_species": 30,
-    "focal_lists": 1
-  },
-  {
     "GRID_CODE": "GJ-KU-MAN-021",
     "n_lists": 1,
     "n_birders": 4,
@@ -1372,17 +1372,17 @@
     "focal_lists": 1
   },
   {
+    "GRID_CODE": "GJ-KU-MAN-029",
+    "n_lists": 1,
+    "n_birders": 5,
+    "n_species": 30,
+    "focal_lists": 1
+  },
+  {
     "GRID_CODE": "GJ-KU-MAN-032",
     "n_lists": 1,
     "n_birders": 4,
     "n_species": 28,
-    "focal_lists": 1
-  },
-  {
-    "GRID_CODE": "GJ-KU-MAN-035",
-    "n_lists": 1,
-    "n_birders": 3,
-    "n_species": 36,
     "focal_lists": 1
   },
   {
@@ -1405,6 +1405,13 @@
     "n_birders": 5,
     "n_species": 29,
     "focal_lists": 0
+  },
+  {
+    "GRID_CODE": "GJ-KU-MAN-044",
+    "n_lists": 1,
+    "n_birders": 3,
+    "n_species": 36,
+    "focal_lists": 1
   },
   {
     "GRID_CODE": "GJ-KU-MAN-046",
