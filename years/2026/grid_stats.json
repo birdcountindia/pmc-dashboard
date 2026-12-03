@@ -134,10 +134,10 @@
   },
   {
     "GRID_CODE": "GJ-KU-ABD-047",
-    "n_lists": 2,
-    "n_birders": 6,
-    "n_species": 55,
-    "focal_lists": 1
+    "n_lists": 1,
+    "n_birders": 3,
+    "n_species": 2,
+    "focal_lists": 0
   },
   {
     "GRID_CODE": "GJ-KU-ABD-048",
@@ -168,10 +168,17 @@
     "focal_lists": 2
   },
   {
+    "GRID_CODE": "GJ-KU-ABD-058",
+    "n_lists": 1,
+    "n_birders": 3,
+    "n_species": 55,
+    "focal_lists": 1
+  },
+  {
     "GRID_CODE": "GJ-KU-ABD-060",
     "n_lists": 6,
     "n_birders": 13,
-    "n_species": 56,
+    "n_species": 57,
     "focal_lists": 5
   },
   {
@@ -353,7 +360,7 @@
     "GRID_CODE": "GJ-KU-ANJ-017",
     "n_lists": 1,
     "n_birders": 5,
-    "n_species": 70,
+    "n_species": 71,
     "focal_lists": 1
   },
   {
@@ -367,7 +374,7 @@
     "GRID_CODE": "GJ-KU-ANJ-025",
     "n_lists": 2,
     "n_birders": 5,
-    "n_species": 58,
+    "n_species": 61,
     "focal_lists": 1
   },
   {
@@ -528,7 +535,7 @@
     "GRID_CODE": "GJ-KU-BHA-029",
     "n_lists": 1,
     "n_birders": 5,
-    "n_species": 35,
+    "n_species": 36,
     "focal_lists": 1
   },
   {
@@ -563,7 +570,7 @@
     "GRID_CODE": "GJ-KU-BHA-048",
     "n_lists": 2,
     "n_birders": 4,
-    "n_species": 24,
+    "n_species": 25,
     "focal_lists": 0
   },
   {
@@ -864,7 +871,7 @@
     "GRID_CODE": "GJ-KU-BHU-099",
     "n_lists": 5,
     "n_birders": 14,
-    "n_species": 79,
+    "n_species": 80,
     "focal_lists": 5
   },
   {
@@ -962,7 +969,7 @@
     "GRID_CODE": "GJ-KU-BHU-134",
     "n_lists": 2,
     "n_birders": 6,
-    "n_species": 8,
+    "n_species": 9,
     "focal_lists": 0
   },
   {
@@ -997,7 +1004,7 @@
     "GRID_CODE": "GJ-KU-BHU-141",
     "n_lists": 1,
     "n_birders": 3,
-    "n_species": 31,
+    "n_species": 32,
     "focal_lists": 1
   },
   {
@@ -1081,7 +1088,7 @@
     "GRID_CODE": "GJ-KU-BHU-165",
     "n_lists": 1,
     "n_birders": 4,
-    "n_species": 22,
+    "n_species": 23,
     "focal_lists": 1
   },
   {
@@ -1095,7 +1102,7 @@
     "GRID_CODE": "GJ-KU-BHU-168",
     "n_lists": 2,
     "n_birders": 3,
-    "n_species": 34,
+    "n_species": 35,
     "focal_lists": 2
   },
   {
@@ -1312,7 +1319,7 @@
     "GRID_CODE": "GJ-KU-LAK-067",
     "n_lists": 1,
     "n_birders": 4,
-    "n_species": 23,
+    "n_species": 24,
     "focal_lists": 1
   },
   {
@@ -1585,7 +1592,7 @@
     "GRID_CODE": "GJ-KU-MUN-002",
     "n_lists": 4,
     "n_birders": 4,
-    "n_species": 22,
+    "n_species": 23,
     "focal_lists": 2
   },
   {
@@ -1760,7 +1767,7 @@
     "GRID_CODE": "GJ-KU-NAK-036",
     "n_lists": 2,
     "n_birders": 7,
-    "n_species": 24,
+    "n_species": 25,
     "focal_lists": 0
   },
   {
@@ -2278,7 +2285,7 @@
     "GRID_CODE": "GJ-KU-RAP-072",
     "n_lists": 2,
     "n_birders": 6,
-    "n_species": 34,
+    "n_species": 35,
     "focal_lists": 1
   },
   {
@@ -2313,7 +2320,7 @@
     "GRID_CODE": "GJ-KU-RAP-082",
     "n_lists": 2,
     "n_birders": 4,
-    "n_species": 34,
+    "n_species": 37,
     "focal_lists": 2
   },
   {

@@ -65,7 +65,7 @@
   },
   {
     "COMMON.NAME": "Green-winged Teal",
-    "category": "species",
+    "category": "issf",
     "taxonomic_order": 625,
     "checklists": 5,
     "total_count": 25,
@@ -221,6 +221,14 @@
     "taxonomic_order": 2934,
     "checklists": 2,
     "total_count": 16,
+    "pct_checklists": 0.3
+  },
+  {
+    "COMMON.NAME": "Great Indian Bustard",
+    "category": "species",
+    "taxonomic_order": 2947,
+    "checklists": 2,
+    "total_count": 21,
     "pct_checklists": 0.3
   },
   {
@@ -422,6 +430,14 @@
     "checklists": 258,
     "total_count": 7273,
     "pct_checklists": 37.1
+  },
+  {
+    "COMMON.NAME": "White-tailed Lapwing",
+    "category": "species",
+    "taxonomic_order": 5935,
+    "checklists": 1,
+    "total_count": 12,
+    "pct_checklists": 0.1
   },
   {
     "COMMON.NAME": "lapwing sp.",
@@ -713,7 +729,7 @@
   },
   {
     "COMMON.NAME": "Lesser Black-backed Gull",
-    "category": "issf",
+    "category": "species",
     "taxonomic_order": 6622,
     "checklists": 6,
     "total_count": 58,
@@ -739,9 +755,9 @@
     "COMMON.NAME": "Caspian Tern",
     "category": "species",
     "taxonomic_order": 6768,
-    "checklists": 12,
-    "total_count": 175,
-    "pct_checklists": 1.7
+    "checklists": 13,
+    "total_count": 447,
+    "pct_checklists": 1.9
   },
   {
     "COMMON.NAME": "Whiskered Tern",
@@ -859,9 +875,9 @@
     "COMMON.NAME": "Oriental Darter",
     "category": "species",
     "taxonomic_order": 7429,
-    "checklists": 28,
-    "total_count": 186,
-    "pct_checklists": 4
+    "checklists": 29,
+    "total_count": 266,
+    "pct_checklists": 4.2
   },
   {
     "COMMON.NAME": "Little Cormorant",
@@ -936,6 +952,14 @@
     "pct_checklists": 5.3
   },
   {
+    "COMMON.NAME": "Yellow Bittern",
+    "category": "species",
+    "taxonomic_order": 7644,
+    "checklists": 1,
+    "total_count": 5,
+    "pct_checklists": 0.1
+  },
+  {
     "COMMON.NAME": "Black-crowned Night Heron",
     "category": "species",
     "taxonomic_order": 7658,
@@ -955,9 +979,9 @@
     "COMMON.NAME": "Western Reef-Heron",
     "category": "species",
     "taxonomic_order": 7713,
-    "checklists": 26,
-    "total_count": 171,
-    "pct_checklists": 3.7
+    "checklists": 27,
+    "total_count": 187,
+    "pct_checklists": 3.9
   },
   {
     "COMMON.NAME": "Little Heron",
@@ -1064,6 +1088,14 @@
     "pct_checklists": 0.3
   },
   {
+    "COMMON.NAME": "Osprey",
+    "category": "species",
+    "taxonomic_order": 7890,
+    "checklists": 6,
+    "total_count": 31,
+    "pct_checklists": 0.9
+  },
+  {
     "COMMON.NAME": "Black-winged Kite",
     "category": "species",
     "taxonomic_order": 7904,
@@ -1088,6 +1120,14 @@
     "pct_checklists": 1.2
   },
   {
+    "COMMON.NAME": "Greater Spotted Eagle",
+    "category": "species",
+    "taxonomic_order": 8100,
+    "checklists": 2,
+    "total_count": 8,
+    "pct_checklists": 0.3
+  },
+  {
     "COMMON.NAME": "Booted Eagle",
     "category": "species",
     "taxonomic_order": 8107,
@@ -1107,9 +1147,9 @@
     "COMMON.NAME": "Shikra",
     "category": "species",
     "taxonomic_order": 8224,
-    "checklists": 45,
-    "total_count": 211,
-    "pct_checklists": 6.5
+    "checklists": 46,
+    "total_count": 214,
+    "pct_checklists": 6.6
   },
   {
     "COMMON.NAME": "Eurasian Sparrowhawk",
@@ -1451,17 +1491,17 @@
     "COMMON.NAME": "Red-backed Shrike",
     "category": "species",
     "taxonomic_order": 21142,
-    "checklists": 57,
-    "total_count": 332,
-    "pct_checklists": 8.2
+    "checklists": 58,
+    "total_count": 372,
+    "pct_checklists": 8.3
   },
   {
     "COMMON.NAME": "Red-tailed Shrike",
     "category": "species",
     "taxonomic_order": 21143,
-    "checklists": 49,
-    "total_count": 275,
-    "pct_checklists": 7.1
+    "checklists": 50,
+    "total_count": 295,
+    "pct_checklists": 7.2
   },
   {
     "COMMON.NAME": "Isabelline Shrike",
@@ -1477,6 +1517,14 @@
     "taxonomic_order": 21150,
     "checklists": 3,
     "total_count": 14,
+    "pct_checklists": 0.4
+  },
+  {
+    "COMMON.NAME": "Brown Shrike",
+    "category": "species",
+    "taxonomic_order": 21151,
+    "checklists": 3,
+    "total_count": 10,
     "pct_checklists": 0.4
   },
   {
@@ -1827,9 +1875,9 @@
     "COMMON.NAME": "Lesser Whitethroat",
     "category": "species",
     "taxonomic_order": 25416,
-    "checklists": 105,
-    "total_count": 599,
-    "pct_checklists": 15.1
+    "checklists": 107,
+    "total_count": 636,
+    "pct_checklists": 15.4
   },
   {
     "COMMON.NAME": "Eastern Orphean Warbler",
@@ -1944,6 +1992,14 @@
     "pct_checklists": 23.9
   },
   {
+    "COMMON.NAME": "Bluethroat",
+    "category": "species",
+    "taxonomic_order": 29603,
+    "checklists": 1,
+    "total_count": 4,
+    "pct_checklists": 0.1
+  },
+  {
     "COMMON.NAME": "Red-breasted Flycatcher",
     "category": "species",
     "taxonomic_order": 29764,
@@ -2025,7 +2081,7 @@
   },
   {
     "COMMON.NAME": "Variable Wheatear",
-    "category": "species",
+    "category": "form",
     "taxonomic_order": 30071,
     "checklists": 111,
     "total_count": 753,
@@ -2219,17 +2275,17 @@
     "COMMON.NAME": "Gray-necked Bunting",
     "category": "species",
     "taxonomic_order": 32991,
-    "checklists": 38,
-    "total_count": 545,
-    "pct_checklists": 5.5
+    "checklists": 39,
+    "total_count": 573,
+    "pct_checklists": 5.6
   },
   {
     "COMMON.NAME": "Striolated Bunting",
     "category": "species",
     "taxonomic_order": 33042,
-    "checklists": 20,
-    "total_count": 206,
-    "pct_checklists": 2.9
+    "checklists": 21,
+    "total_count": 218,
+    "pct_checklists": 3
   },
   {
     "COMMON.NAME": "emberizid bunting sp.",

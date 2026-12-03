@@ -723,9 +723,9 @@
     "COMMON.NAME": "Oriental Darter",
     "category": "species",
     "taxonomic_order": 7429,
-    "checklists": 11,
-    "total_count": 85,
-    "pct_checklists": 6.7
+    "checklists": 12,
+    "total_count": 165,
+    "pct_checklists": 7.3
   },
   {
     "COMMON.NAME": "Little Cormorant",
@@ -790,6 +790,14 @@
     "checklists": 14,
     "total_count": 617,
     "pct_checklists": 8.5
+  },
+  {
+    "COMMON.NAME": "Yellow Bittern",
+    "category": "species",
+    "taxonomic_order": 7644,
+    "checklists": 1,
+    "total_count": 5,
+    "pct_checklists": 0.6
   },
   {
     "COMMON.NAME": "Black-crowned Night Heron",
@@ -888,6 +896,14 @@
     "pct_checklists": 0.6
   },
   {
+    "COMMON.NAME": "Osprey",
+    "category": "species",
+    "taxonomic_order": 7890,
+    "checklists": 4,
+    "total_count": 22,
+    "pct_checklists": 2.4
+  },
+  {
     "COMMON.NAME": "Black-winged Kite",
     "category": "species",
     "taxonomic_order": 7904,
@@ -910,6 +926,14 @@
     "checklists": 4,
     "total_count": 12,
     "pct_checklists": 2.4
+  },
+  {
+    "COMMON.NAME": "Greater Spotted Eagle",
+    "category": "species",
+    "taxonomic_order": 8100,
+    "checklists": 2,
+    "total_count": 8,
+    "pct_checklists": 1.2
   },
   {
     "COMMON.NAME": "Booted Eagle",
@@ -1219,17 +1243,17 @@
     "COMMON.NAME": "Red-backed Shrike",
     "category": "species",
     "taxonomic_order": 21142,
-    "checklists": 23,
-    "total_count": 151,
-    "pct_checklists": 14
+    "checklists": 24,
+    "total_count": 179,
+    "pct_checklists": 14.6
   },
   {
     "COMMON.NAME": "Red-tailed Shrike",
     "category": "species",
     "taxonomic_order": 21143,
-    "checklists": 21,
-    "total_count": 107,
-    "pct_checklists": 12.8
+    "checklists": 22,
+    "total_count": 127,
+    "pct_checklists": 13.4
   },
   {
     "COMMON.NAME": "Isabelline Shrike",
@@ -1246,6 +1270,14 @@
     "checklists": 1,
     "total_count": 1,
     "pct_checklists": 0.6
+  },
+  {
+    "COMMON.NAME": "Brown Shrike",
+    "category": "species",
+    "taxonomic_order": 21151,
+    "checklists": 2,
+    "total_count": 6,
+    "pct_checklists": 1.2
   },
   {
     "COMMON.NAME": "Bay-backed Shrike",
@@ -1555,9 +1587,9 @@
     "COMMON.NAME": "Lesser Whitethroat",
     "category": "species",
     "taxonomic_order": 25416,
-    "checklists": 57,
-    "total_count": 343,
-    "pct_checklists": 34.8
+    "checklists": 59,
+    "total_count": 380,
+    "pct_checklists": 36
   },
   {
     "COMMON.NAME": "Eastern Orphean Warbler",
@@ -1662,6 +1694,14 @@
     "checklists": 84,
     "total_count": 896,
     "pct_checklists": 51.2
+  },
+  {
+    "COMMON.NAME": "Bluethroat",
+    "category": "species",
+    "taxonomic_order": 29603,
+    "checklists": 1,
+    "total_count": 4,
+    "pct_checklists": 0.6
   },
   {
     "COMMON.NAME": "Taiga/Red-breasted Flycatcher",
@@ -1915,17 +1955,17 @@
     "COMMON.NAME": "Gray-necked Bunting",
     "category": "species",
     "taxonomic_order": 32991,
-    "checklists": 19,
-    "total_count": 293,
-    "pct_checklists": 11.6
+    "checklists": 20,
+    "total_count": 321,
+    "pct_checklists": 12.2
   },
   {
     "COMMON.NAME": "Striolated Bunting",
     "category": "species",
     "taxonomic_order": 33042,
-    "checklists": 10,
-    "total_count": 132,
-    "pct_checklists": 6.1
+    "checklists": 11,
+    "total_count": 144,
+    "pct_checklists": 6.7
   },
   {
     "COMMON.NAME": "emberizid bunting sp.",

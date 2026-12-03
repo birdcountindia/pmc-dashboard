@@ -200,6 +200,14 @@
     "pct_checklists": 0.2
   },
   {
+    "COMMON.NAME": "Great Indian Bustard",
+    "category": "species",
+    "taxonomic_order": 2947,
+    "checklists": 2,
+    "total_count": 21,
+    "pct_checklists": 0.4
+  },
+  {
     "COMMON.NAME": "Greater Coucal",
     "category": "species",
     "taxonomic_order": 3150,
@@ -382,6 +390,14 @@
     "checklists": 158,
     "total_count": 4860,
     "pct_checklists": 29.8
+  },
+  {
+    "COMMON.NAME": "White-tailed Lapwing",
+    "category": "species",
+    "taxonomic_order": 5935,
+    "checklists": 1,
+    "total_count": 12,
+    "pct_checklists": 0.2
   },
   {
     "COMMON.NAME": "lapwing sp.",
@@ -633,7 +649,7 @@
   },
   {
     "COMMON.NAME": "Lesser Black-backed Gull",
-    "category": "issf",
+    "category": "species",
     "taxonomic_order": 6622,
     "checklists": 4,
     "total_count": 25,
@@ -659,9 +675,9 @@
     "COMMON.NAME": "Caspian Tern",
     "category": "species",
     "taxonomic_order": 6768,
-    "checklists": 8,
-    "total_count": 138,
-    "pct_checklists": 1.5
+    "checklists": 9,
+    "total_count": 410,
+    "pct_checklists": 1.7
   },
   {
     "COMMON.NAME": "Whiskered Tern",
@@ -859,9 +875,9 @@
     "COMMON.NAME": "Western Reef-Heron",
     "category": "species",
     "taxonomic_order": 7713,
-    "checklists": 18,
-    "total_count": 128,
-    "pct_checklists": 3.4
+    "checklists": 19,
+    "total_count": 144,
+    "pct_checklists": 3.6
   },
   {
     "COMMON.NAME": "Indian Pond-Heron",
@@ -960,6 +976,14 @@
     "pct_checklists": 0.2
   },
   {
+    "COMMON.NAME": "Osprey",
+    "category": "species",
+    "taxonomic_order": 7890,
+    "checklists": 2,
+    "total_count": 9,
+    "pct_checklists": 0.4
+  },
+  {
     "COMMON.NAME": "Black-winged Kite",
     "category": "species",
     "taxonomic_order": 7904,
@@ -1003,9 +1027,9 @@
     "COMMON.NAME": "Shikra",
     "category": "species",
     "taxonomic_order": 8224,
-    "checklists": 30,
-    "total_count": 151,
-    "pct_checklists": 5.6
+    "checklists": 31,
+    "total_count": 154,
+    "pct_checklists": 5.8
   },
   {
     "COMMON.NAME": "Eurasian Sparrowhawk",
@@ -1300,7 +1324,7 @@
     "category": "species",
     "taxonomic_order": 21142,
     "checklists": 34,
-    "total_count": 181,
+    "total_count": 193,
     "pct_checklists": 6.4
   },
   {
@@ -1326,6 +1350,14 @@
     "checklists": 2,
     "total_count": 13,
     "pct_checklists": 0.4
+  },
+  {
+    "COMMON.NAME": "Brown Shrike",
+    "category": "species",
+    "taxonomic_order": 21151,
+    "checklists": 1,
+    "total_count": 4,
+    "pct_checklists": 0.2
   },
   {
     "COMMON.NAME": "Bay-backed Shrike",

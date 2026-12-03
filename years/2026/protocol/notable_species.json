@@ -15,7 +15,7 @@
     "name": "Brown Shrike",
     "slug": "brown-shrike",
     "image": "www/species/brown-shrike.svg",
-    "checklists": 0
+    "checklists": 2
   },
   {
     "name": "Eastern Orphean Warbler",
@@ -69,7 +69,7 @@
     "name": "Striolated Bunting",
     "slug": "striolated-bunting",
     "image": "www/species/striolated-bunting.svg",
-    "checklists": 10
+    "checklists": 11
   },
   {
     "name": "White-bellied Minivet",
