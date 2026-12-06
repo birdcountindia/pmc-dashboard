@@ -984,6 +984,14 @@
     "pct_checklists": 12.2
   },
   {
+    "COMMON.NAME": "Western/Eastern Marsh Harrier",
+    "category": "slash",
+    "taxonomic_order": 8371,
+    "checklists": 1,
+    "total_count": 1,
+    "pct_checklists": 0.6
+  },
+  {
     "COMMON.NAME": "Pallid Harrier",
     "category": "species",
     "taxonomic_order": 8385,
@@ -1011,9 +1019,9 @@
     "COMMON.NAME": "Black Kite",
     "category": "species",
     "taxonomic_order": 8406,
-    "checklists": 1,
-    "total_count": 10,
-    "pct_checklists": 0.6
+    "checklists": 2,
+    "total_count": 14,
+    "pct_checklists": 1.2
   },
   {
     "COMMON.NAME": "Brahminy Kite",

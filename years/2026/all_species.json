@@ -65,7 +65,7 @@
   },
   {
     "COMMON.NAME": "Green-winged Teal",
-    "category": "species",
+    "category": "issf",
     "taxonomic_order": 625,
     "checklists": 5,
     "total_count": 25,
@@ -1176,6 +1176,14 @@
     "pct_checklists": 9.4
   },
   {
+    "COMMON.NAME": "Western/Eastern Marsh Harrier",
+    "category": "slash",
+    "taxonomic_order": 8371,
+    "checklists": 1,
+    "total_count": 1,
+    "pct_checklists": 0.1
+  },
+  {
     "COMMON.NAME": "Pallid Harrier",
     "category": "species",
     "taxonomic_order": 8385,
@@ -1211,9 +1219,9 @@
     "COMMON.NAME": "Black Kite",
     "category": "species",
     "taxonomic_order": 8406,
-    "checklists": 4,
-    "total_count": 23,
-    "pct_checklists": 0.6
+    "checklists": 5,
+    "total_count": 27,
+    "pct_checklists": 0.7
   },
   {
     "COMMON.NAME": "Brahminy Kite",
@@ -1230,6 +1238,14 @@
     "checklists": 2,
     "total_count": 8,
     "pct_checklists": 0.3
+  },
+  {
+    "COMMON.NAME": "Common Buzzard",
+    "category": "species",
+    "taxonomic_order": 8606,
+    "checklists": 1,
+    "total_count": 2,
+    "pct_checklists": 0.1
   },
   {
     "COMMON.NAME": "Long-legged Buzzard",
@@ -1387,9 +1403,9 @@
     "COMMON.NAME": "Eurasian Hobby",
     "category": "species",
     "taxonomic_order": 12153,
-    "checklists": 2,
-    "total_count": 5,
-    "pct_checklists": 0.3
+    "checklists": 3,
+    "total_count": 9,
+    "pct_checklists": 0.4
   },
   {
     "COMMON.NAME": "Laggar Falcon",
@@ -2081,7 +2097,7 @@
   },
   {
     "COMMON.NAME": "Variable Wheatear",
-    "category": "species",
+    "category": "form",
     "taxonomic_order": 30071,
     "checklists": 111,
     "total_count": 753,

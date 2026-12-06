@@ -1112,6 +1112,14 @@
     "pct_checklists": 0.2
   },
   {
+    "COMMON.NAME": "Common Buzzard",
+    "category": "species",
+    "taxonomic_order": 8606,
+    "checklists": 1,
+    "total_count": 2,
+    "pct_checklists": 0.2
+  },
+  {
     "COMMON.NAME": "Long-legged Buzzard",
     "category": "species",
     "taxonomic_order": 8619,
@@ -1262,6 +1270,14 @@
     "checklists": 3,
     "total_count": 10,
     "pct_checklists": 0.6
+  },
+  {
+    "COMMON.NAME": "Eurasian Hobby",
+    "category": "species",
+    "taxonomic_order": 12153,
+    "checklists": 1,
+    "total_count": 4,
+    "pct_checklists": 0.2
   },
   {
     "COMMON.NAME": "diurnal raptor sp.",
