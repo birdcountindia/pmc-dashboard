@@ -1915,9 +1915,9 @@
     "COMMON.NAME": "Greater Whitethroat",
     "category": "species",
     "taxonomic_order": 25475,
-    "checklists": 32,
-    "total_count": 160,
-    "pct_checklists": 4.6
+    "checklists": 31,
+    "total_count": 159,
+    "pct_checklists": 4.5
   },
   {
     "COMMON.NAME": "old world warbler sp.",
@@ -2097,7 +2097,7 @@
   },
   {
     "COMMON.NAME": "Variable Wheatear",
-    "category": "form",
+    "category": "species",
     "taxonomic_order": 30071,
     "checklists": 111,
     "total_count": 753,
