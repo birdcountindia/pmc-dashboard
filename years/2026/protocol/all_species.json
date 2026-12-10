@@ -49,7 +49,7 @@
   },
   {
     "COMMON.NAME": "Green-winged Teal",
-    "category": "species",
+    "category": "issf",
     "taxonomic_order": 625,
     "checklists": 2,
     "total_count": 9,
@@ -979,9 +979,9 @@
     "COMMON.NAME": "Western Marsh Harrier",
     "category": "species",
     "taxonomic_order": 8365,
-    "checklists": 20,
-    "total_count": 103,
-    "pct_checklists": 12.2
+    "checklists": 21,
+    "total_count": 104,
+    "pct_checklists": 12.8
   },
   {
     "COMMON.NAME": "Western/Eastern Marsh Harrier",
