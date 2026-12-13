@@ -65,7 +65,7 @@
   },
   {
     "COMMON.NAME": "Green-winged Teal",
-    "category": "issf",
+    "category": "species",
     "taxonomic_order": 625,
     "checklists": 5,
     "total_count": 25,
@@ -729,7 +729,7 @@
   },
   {
     "COMMON.NAME": "Lesser Black-backed Gull",
-    "category": "issf",
+    "category": "species",
     "taxonomic_order": 6622,
     "checklists": 6,
     "total_count": 58,
@@ -1747,9 +1747,9 @@
     "COMMON.NAME": "Sykes's Warbler",
     "category": "species",
     "taxonomic_order": 23737,
-    "checklists": 20,
-    "total_count": 103,
-    "pct_checklists": 2.9
+    "checklists": 21,
+    "total_count": 105,
+    "pct_checklists": 3
   },
   {
     "COMMON.NAME": "Booted/Sykes's Warbler",
@@ -1771,9 +1771,9 @@
     "COMMON.NAME": "Blyth's Reed Warbler",
     "category": "species",
     "taxonomic_order": 23775,
-    "checklists": 15,
-    "total_count": 74,
-    "pct_checklists": 2.2
+    "checklists": 16,
+    "total_count": 75,
+    "pct_checklists": 2.3
   },
   {
     "COMMON.NAME": "Clamorous Reed Warbler",
@@ -2099,9 +2099,9 @@
     "COMMON.NAME": "Variable Wheatear",
     "category": "species",
     "taxonomic_order": 30071,
-    "checklists": 111,
-    "total_count": 753,
-    "pct_checklists": 16
+    "checklists": 112,
+    "total_count": 754,
+    "pct_checklists": 16.1
   },
   {
     "COMMON.NAME": "wheatear sp.",

@@ -649,7 +649,7 @@
   },
   {
     "COMMON.NAME": "Lesser Black-backed Gull",
-    "category": "issf",
+    "category": "species",
     "taxonomic_order": 6622,
     "checklists": 4,
     "total_count": 25,
@@ -1563,9 +1563,9 @@
     "COMMON.NAME": "Sykes's Warbler",
     "category": "species",
     "taxonomic_order": 23737,
-    "checklists": 11,
-    "total_count": 61,
-    "pct_checklists": 2.1
+    "checklists": 12,
+    "total_count": 63,
+    "pct_checklists": 2.3
   },
   {
     "COMMON.NAME": "Iduna sp.",
@@ -1579,9 +1579,9 @@
     "COMMON.NAME": "Blyth's Reed Warbler",
     "category": "species",
     "taxonomic_order": 23775,
-    "checklists": 4,
-    "total_count": 13,
-    "pct_checklists": 0.8
+    "checklists": 5,
+    "total_count": 14,
+    "pct_checklists": 0.9
   },
   {
     "COMMON.NAME": "Clamorous Reed Warbler",
@@ -1859,9 +1859,9 @@
     "COMMON.NAME": "Variable Wheatear",
     "category": "species",
     "taxonomic_order": 30071,
-    "checklists": 65,
-    "total_count": 444,
-    "pct_checklists": 12.2
+    "checklists": 66,
+    "total_count": 445,
+    "pct_checklists": 12.4
   },
   {
     "COMMON.NAME": "wheatear sp.",
