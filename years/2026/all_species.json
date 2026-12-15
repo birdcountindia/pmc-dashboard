@@ -65,7 +65,7 @@
   },
   {
     "COMMON.NAME": "Green-winged Teal",
-    "category": "issf",
+    "category": "species",
     "taxonomic_order": 625,
     "checklists": 5,
     "total_count": 25,
@@ -483,9 +483,9 @@
     "COMMON.NAME": "Kentish Plover",
     "category": "species",
     "taxonomic_order": 5994,
-    "checklists": 20,
-    "total_count": 286,
-    "pct_checklists": 2.9
+    "checklists": 19,
+    "total_count": 283,
+    "pct_checklists": 2.7
   },
   {
     "COMMON.NAME": "plover sp.",
