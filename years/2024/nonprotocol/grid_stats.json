@@ -630,7 +630,7 @@
     "focal_lists": 0
   },
   {
-    "GRID_CODE": "GJ-KU-RAN-478",
+    "GRID_CODE": "GJ-KU-RAN-480",
     "n_lists": 1,
     "n_birders": 4,
     "n_species": 1,
@@ -752,7 +752,7 @@
     "GRID_CODE": "GJ-KU-RAP-096",
     "n_lists": 1,
     "n_birders": 2,
-    "n_species": 34,
+    "n_species": 35,
     "focal_lists": 1
   }
 ]

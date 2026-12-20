@@ -1169,7 +1169,7 @@
   },
   {
     "COMMON.NAME": "Common Buzzard",
-    "category": "issf",
+    "category": "species",
     "taxonomic_order": 8606,
     "checklists": 2,
     "total_count": 4,
@@ -1411,9 +1411,9 @@
     "COMMON.NAME": "Red-backed Shrike",
     "category": "species",
     "taxonomic_order": 21142,
-    "checklists": 55,
-    "total_count": 307,
-    "pct_checklists": 12.3
+    "checklists": 56,
+    "total_count": 315,
+    "pct_checklists": 12.5
   },
   {
     "COMMON.NAME": "Red-tailed Shrike",
