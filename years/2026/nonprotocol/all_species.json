@@ -5,7 +5,7 @@
     "taxonomic_order": 258,
     "checklists": 21,
     "total_count": 534,
-    "pct_checklists": 4
+    "pct_checklists": 3.9
   },
   {
     "COMMON.NAME": "Knob-billed Duck",
@@ -85,7 +85,7 @@
     "taxonomic_order": 1595,
     "checklists": 46,
     "total_count": 405,
-    "pct_checklists": 8.7
+    "pct_checklists": 8.6
   },
   {
     "COMMON.NAME": "Gray Francolin",
@@ -93,7 +93,7 @@
     "taxonomic_order": 1661,
     "checklists": 120,
     "total_count": 1702,
-    "pct_checklists": 22.6
+    "pct_checklists": 22.5
   },
   {
     "COMMON.NAME": "Black Francolin",
@@ -141,7 +141,7 @@
     "taxonomic_order": 1890,
     "checklists": 98,
     "total_count": 4886,
-    "pct_checklists": 18.5
+    "pct_checklists": 18.4
   },
   {
     "COMMON.NAME": "Eurasian Collared-Dove",
@@ -149,15 +149,15 @@
     "taxonomic_order": 2055,
     "checklists": 147,
     "total_count": 4493,
-    "pct_checklists": 27.7
+    "pct_checklists": 27.6
   },
   {
     "COMMON.NAME": "Red Collared-Dove",
     "category": "species",
     "taxonomic_order": 2083,
-    "checklists": 35,
-    "total_count": 380,
-    "pct_checklists": 6.6
+    "checklists": 36,
+    "total_count": 388,
+    "pct_checklists": 6.8
   },
   {
     "COMMON.NAME": "Eurasian/Red Collared-Dove",
@@ -173,7 +173,7 @@
     "taxonomic_order": 2095,
     "checklists": 153,
     "total_count": 4460,
-    "pct_checklists": 28.8
+    "pct_checklists": 28.7
   },
   {
     "COMMON.NAME": "pigeon/dove sp.",
@@ -237,7 +237,7 @@
     "taxonomic_order": 3298,
     "checklists": 21,
     "total_count": 103,
-    "pct_checklists": 4
+    "pct_checklists": 3.9
   },
   {
     "COMMON.NAME": "Common Cuckoo",
@@ -357,7 +357,7 @@
     "taxonomic_order": 5801,
     "checklists": 71,
     "total_count": 1822,
-    "pct_checklists": 13.4
+    "pct_checklists": 13.3
   },
   {
     "COMMON.NAME": "Pied Avocet",
@@ -389,7 +389,7 @@
     "taxonomic_order": 5922,
     "checklists": 158,
     "total_count": 4860,
-    "pct_checklists": 29.8
+    "pct_checklists": 29.6
   },
   {
     "COMMON.NAME": "White-tailed Lapwing",
@@ -517,7 +517,7 @@
     "taxonomic_order": 6169,
     "checklists": 38,
     "total_count": 282,
-    "pct_checklists": 7.2
+    "pct_checklists": 7.1
   },
   {
     "COMMON.NAME": "Marsh Sandpiper",
@@ -669,7 +669,7 @@
     "taxonomic_order": 6760,
     "checklists": 21,
     "total_count": 273,
-    "pct_checklists": 4
+    "pct_checklists": 3.9
   },
   {
     "COMMON.NAME": "Caspian Tern",
@@ -693,7 +693,7 @@
     "taxonomic_order": 6780,
     "checklists": 53,
     "total_count": 698,
-    "pct_checklists": 10
+    "pct_checklists": 9.9
   },
   {
     "COMMON.NAME": "River/Black-bellied Tern",
@@ -789,7 +789,7 @@
     "taxonomic_order": 7441,
     "checklists": 70,
     "total_count": 1059,
-    "pct_checklists": 13.2
+    "pct_checklists": 13.1
   },
   {
     "COMMON.NAME": "Great Cormorant",
@@ -845,7 +845,7 @@
     "taxonomic_order": 7561,
     "checklists": 53,
     "total_count": 586,
-    "pct_checklists": 10
+    "pct_checklists": 9.9
   },
   {
     "COMMON.NAME": "Eurasian Spoonbill",
@@ -907,9 +907,9 @@
     "COMMON.NAME": "Medium Egret",
     "category": "species",
     "taxonomic_order": 7795,
-    "checklists": 19,
-    "total_count": 100,
-    "pct_checklists": 3.6
+    "checklists": 20,
+    "total_count": 101,
+    "pct_checklists": 3.8
   },
   {
     "COMMON.NAME": "Eastern Cattle-Egret/Medium Egret",
@@ -931,17 +931,17 @@
     "COMMON.NAME": "Gray Heron",
     "category": "species",
     "taxonomic_order": 7803,
-    "checklists": 36,
-    "total_count": 286,
-    "pct_checklists": 6.8
+    "checklists": 37,
+    "total_count": 290,
+    "pct_checklists": 6.9
   },
   {
     "COMMON.NAME": "Purple Heron",
     "category": "species",
     "taxonomic_order": 7824,
-    "checklists": 10,
-    "total_count": 36,
-    "pct_checklists": 1.9
+    "checklists": 11,
+    "total_count": 37,
+    "pct_checklists": 2.1
   },
   {
     "COMMON.NAME": "white egret sp.",
@@ -1053,7 +1053,7 @@
     "taxonomic_order": 8365,
     "checklists": 45,
     "total_count": 197,
-    "pct_checklists": 8.5
+    "pct_checklists": 8.4
   },
   {
     "COMMON.NAME": "Pallid Harrier",
@@ -1179,17 +1179,17 @@
     "COMMON.NAME": "Asian Green Bee-eater",
     "category": "species",
     "taxonomic_order": 9879,
-    "checklists": 172,
-    "total_count": 4532,
-    "pct_checklists": 32.4
+    "checklists": 174,
+    "total_count": 4541,
+    "pct_checklists": 32.6
   },
   {
     "COMMON.NAME": "Blue-cheeked Bee-eater",
     "category": "species",
     "taxonomic_order": 9888,
-    "checklists": 62,
-    "total_count": 1258,
-    "pct_checklists": 11.7
+    "checklists": 63,
+    "total_count": 1263,
+    "pct_checklists": 11.8
   },
   {
     "COMMON.NAME": "Blue-cheeked/Blue-tailed Bee-eater",
@@ -1227,8 +1227,8 @@
     "COMMON.NAME": "European Roller",
     "category": "species",
     "taxonomic_order": 10400,
-    "checklists": 289,
-    "total_count": 4272,
+    "checklists": 290,
+    "total_count": 4277,
     "pct_checklists": 54.4
   },
   {
@@ -1293,7 +1293,7 @@
     "taxonomic_order": 12431,
     "checklists": 38,
     "total_count": 518,
-    "pct_checklists": 7.2
+    "pct_checklists": 7.1
   },
   {
     "COMMON.NAME": "Small Minivet",
@@ -1323,9 +1323,9 @@
     "COMMON.NAME": "White-tailed Iora",
     "category": "species",
     "taxonomic_order": 20120,
-    "checklists": 14,
-    "total_count": 101,
-    "pct_checklists": 2.6
+    "checklists": 15,
+    "total_count": 103,
+    "pct_checklists": 2.8
   },
   {
     "COMMON.NAME": "Black Drongo",
@@ -1333,7 +1333,7 @@
     "taxonomic_order": 20532,
     "checklists": 96,
     "total_count": 1300,
-    "pct_checklists": 18.1
+    "pct_checklists": 18
   },
   {
     "COMMON.NAME": "Red-backed Shrike",
@@ -1357,7 +1357,7 @@
     "taxonomic_order": 21145,
     "checklists": 38,
     "total_count": 226,
-    "pct_checklists": 7.2
+    "pct_checklists": 7.1
   },
   {
     "COMMON.NAME": "Red-tailed/Isabelline Shrike",
@@ -1389,7 +1389,7 @@
     "taxonomic_order": 21167,
     "checklists": 37,
     "total_count": 243,
-    "pct_checklists": 7
+    "pct_checklists": 6.9
   },
   {
     "COMMON.NAME": "Great Gray Shrike",
@@ -1437,7 +1437,7 @@
     "taxonomic_order": 22520,
     "checklists": 69,
     "total_count": 1420,
-    "pct_checklists": 13
+    "pct_checklists": 12.9
   },
   {
     "COMMON.NAME": "Indian Bushlark",
@@ -1461,7 +1461,7 @@
     "taxonomic_order": 22768,
     "checklists": 37,
     "total_count": 426,
-    "pct_checklists": 7
+    "pct_checklists": 6.9
   },
   {
     "COMMON.NAME": "Greater Short-toed Lark",
@@ -1621,7 +1621,7 @@
     "taxonomic_order": 24292,
     "checklists": 55,
     "total_count": 811,
-    "pct_checklists": 10.4
+    "pct_checklists": 10.3
   },
   {
     "COMMON.NAME": "Wire-tailed Swallow",
@@ -1629,15 +1629,15 @@
     "taxonomic_order": 24314,
     "checklists": 77,
     "total_count": 887,
-    "pct_checklists": 14.5
+    "pct_checklists": 14.4
   },
   {
     "COMMON.NAME": "Eastern Red-rumped Swallow",
     "category": "species",
     "taxonomic_order": 24345,
-    "checklists": 47,
-    "total_count": 490,
-    "pct_checklists": 8.9
+    "checklists": 48,
+    "total_count": 500,
+    "pct_checklists": 9
   },
   {
     "COMMON.NAME": "Streak-throated Swallow",
@@ -1659,9 +1659,9 @@
     "COMMON.NAME": "Red-vented Bulbul",
     "category": "species",
     "taxonomic_order": 24860,
-    "checklists": 125,
-    "total_count": 2945,
-    "pct_checklists": 23.5
+    "checklists": 127,
+    "total_count": 2951,
+    "pct_checklists": 23.8
   },
   {
     "COMMON.NAME": "White-eared Bulbul",
@@ -1669,7 +1669,7 @@
     "taxonomic_order": 24882,
     "checklists": 107,
     "total_count": 1892,
-    "pct_checklists": 20.2
+    "pct_checklists": 20.1
   },
   {
     "COMMON.NAME": "Green Warbler",
@@ -1733,15 +1733,15 @@
     "taxonomic_order": 26768,
     "checklists": 129,
     "total_count": 3845,
-    "pct_checklists": 24.3
+    "pct_checklists": 24.2
   },
   {
     "COMMON.NAME": "Rosy Starling",
     "category": "species",
     "taxonomic_order": 28003,
-    "checklists": 70,
-    "total_count": 5189,
-    "pct_checklists": 13.2
+    "checklists": 71,
+    "total_count": 5191,
+    "pct_checklists": 13.3
   },
   {
     "COMMON.NAME": "Brahminy Starling",
@@ -1875,9 +1875,9 @@
     "COMMON.NAME": "Purple Sunbird",
     "category": "species",
     "taxonomic_order": 30678,
-    "checklists": 78,
-    "total_count": 882,
-    "pct_checklists": 14.7
+    "checklists": 79,
+    "total_count": 883,
+    "pct_checklists": 14.8
   },
   {
     "COMMON.NAME": "Streaked Weaver",
@@ -1893,7 +1893,7 @@
     "taxonomic_order": 31143,
     "checklists": 55,
     "total_count": 1770,
-    "pct_checklists": 10.4
+    "pct_checklists": 10.3
   },
   {
     "COMMON.NAME": "Indian Silverbill",
@@ -1909,7 +1909,7 @@
     "taxonomic_order": 31772,
     "checklists": 126,
     "total_count": 8950,
-    "pct_checklists": 23.7
+    "pct_checklists": 23.6
   },
   {
     "COMMON.NAME": "Yellow-throated Sparrow",
@@ -1933,7 +1933,7 @@
     "taxonomic_order": 31922,
     "checklists": 21,
     "total_count": 149,
-    "pct_checklists": 4
+    "pct_checklists": 3.9
   },
   {
     "COMMON.NAME": "White-browed Wagtail",
