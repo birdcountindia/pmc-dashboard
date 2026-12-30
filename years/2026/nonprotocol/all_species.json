@@ -57,7 +57,7 @@
   },
   {
     "COMMON.NAME": "Green-winged Teal",
-    "category": "species",
+    "category": "issf",
     "taxonomic_order": 625,
     "checklists": 3,
     "total_count": 16,
@@ -649,7 +649,7 @@
   },
   {
     "COMMON.NAME": "Lesser Black-backed Gull",
-    "category": "species",
+    "category": "issf",
     "taxonomic_order": 6622,
     "checklists": 4,
     "total_count": 25,
